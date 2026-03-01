@@ -30,7 +30,7 @@ A premium, production-grade weather app built with **React + shadcn/ui + Tailwin
 | Architecture | Adapter pattern, TTL cache, rate limiting, cluster mode |
 
 ## 🚀 Quick Start
-
+https://roadmap.sh/projects/weather-app
 ### Prerequisites
 
 - Node.js 18+
